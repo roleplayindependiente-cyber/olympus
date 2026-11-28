@@ -980,3 +980,260 @@
     overflow: visible !important;
   }
 }
+
+.olympus70.olympus70 {
+  width: 100% !important;
+  max-width: 475px !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.olympus70 .olympus78 {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 17px !important;
+
+  margin: 7px 28px 23px !important;
+  padding: 0 !important;
+}
+
+.olympus70 .olympus78::before,
+.olympus70 .olympus78::after {
+  content: "" !important;
+  display: block !important;
+  flex: 1 1 0 !important;
+
+  height: 1px !important;
+  background: var(--or-linea) !important;
+}
+
+.olympus70 .olympus78 > .olympus85 {
+  display: block !important;
+  flex: 0 0 32px !important;
+
+  width: 32px !important;
+  height: 38px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  font-size: 0 !important;
+  line-height: 0 !important;
+  border: 0 !important;
+
+  background: center / contain no-repeat !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46' fill='none' stroke='%23cbb17e' stroke-width='1.15' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='20' cy='21' rx='17' ry='18'/%3E%3Cpath d='M11 12h18M12 15h16M14 20h12v13H14ZM18 22v9m4-9v9M12 36h16M10 39h20M13 19c-6 0-6-7-2-7 4 0 4 5 1 5M27 19c6 0 6-7 2-7-4 0-4 5-1 5'/%3E%3C/svg%3E") !important;
+}
+
+.olympus70 .olympus85::before,
+.olympus70 .olympus85::after {
+  content: none !important;
+}
+
+.olympus70 .olympus79 {
+  display: block !important;
+  padding: 0 27px 27px !important;
+  margin: 0 !important;
+}
+
+.olympus70 .olympus80 {
+  display: grid !important;
+  grid-template-columns: 76px minmax(0, 1fr) !important;
+  align-items: center !important;
+  gap: 21px !important;
+
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 19px !important;
+
+  background: var(--or-panel) !important;
+  border: 1px solid var(--or-linea) !important;
+}
+
+.olympus70 .olympus81 {
+  position: relative !important;
+
+  width: 76px !important;
+  height: 88px !important;
+  margin: 0 !important;
+  padding: 1px !important;
+
+  background: var(--or-oro) !important;
+  overflow: hidden !important;
+
+  clip-path: polygon(
+    50% 0, 100% 25%, 100% 75%,
+    50% 100%, 0 75%, 0 25%
+  );
+}
+
+.olympus70 .olympus81 > img {
+  display: block !important;
+  float: none !important;
+
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+
+  object-fit: cover !important;
+  object-position: 50% 35% !important;
+
+  filter:
+    grayscale(.15)
+    sepia(.25)
+    saturate(.65)
+    brightness(.82)
+    contrast(.88) !important;
+}
+
+.olympus70 .olympus82 {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 13px !important;
+
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.olympus70 .olympus86 {
+  display: block !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.olympus70 .olympus86 > span {
+  display: block !important;
+  margin: 0 0 5px !important;
+  padding: 0 !important;
+
+  color: var(--or-oro) !important;
+  font: 9px/1.5 Arial, sans-serif !important;
+  letter-spacing: 1.6px !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+.olympus70 .olympus86 > p {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: var(--or-marfil) !important;
+  font: 12px/1.65 Arial, sans-serif !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  text-align: left !important;
+  overflow-wrap: anywhere;
+}
+
+.olympus70 .olympus83 {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 0 22px !important;
+
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 8px 0 0 !important;
+  padding: 0 !important;
+
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.olympus70 .olympus83 > .olympus87 {
+  display: block !important;
+  float: none !important;
+  grid-column: auto !important;
+
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 17px 0 !important;
+
+  border: 0 !important;
+  border-bottom: 1px solid var(--or-linea) !important;
+  background: transparent !important;
+
+  text-align: left !important;
+}
+
+.olympus70 .olympus83 > .olympus87:nth-of-type(n + 3) {
+  grid-column: 1 / -1 !important;
+}
+
+.olympus70 .olympus83 > .olympus87:last-of-type {
+  padding-bottom: 0 !important;
+  border-bottom: 0 !important;
+}
+
+.olympus70 .olympus87 > span {
+  display: block !important;
+  margin: 0 0 7px !important;
+  padding: 0 !important;
+
+  color: var(--or-oro) !important;
+  font: 9px/1.5 Arial, sans-serif !important;
+  letter-spacing: 1.5px !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+.olympus70 .olympus87 > p {
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: var(--or-suave) !important;
+  font: 12px/1.8 Arial, sans-serif !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  text-align: left !important;
+  overflow-wrap: anywhere;
+}
+
+
+.olympus70 :is(
+  .olympus78, .olympus79, .olympus80,
+  .olympus81, .olympus82, .olympus83,
+  .olympus86, .olympus87
+) > br {
+  display: none !important;
+}
+
+
+@container (max-width: 360px) {
+  .olympus70 .olympus79 {
+    padding: 0 18px 23px !important;
+  }
+
+  .olympus70 .olympus78 {
+    margin-right: 22px !important;
+    margin-left: 22px !important;
+  }
+
+  .olympus70 .olympus80 {
+    grid-template-columns: 62px minmax(0, 1fr) !important;
+    gap: 15px !important;
+    padding: 15px !important;
+  }
+
+  .olympus70 .olympus81 {
+    width: 62px !important;
+    height: 72px !important;
+  }
+}
+
+@container (max-width: 280px) {
+  .olympus70 .olympus83 {
+    grid-template-columns: 1fr !important;
+  }
+}
