@@ -1,3 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap");
+
+.olympus30.boreas,
+.olympus70.boreas {
+  --boreas-lectura: "Poppins", Arial, sans-serif;
+  --boreas-cuerpo: 15px;
+  --boreas-datos: 14px;
+}
+
+.olympus30.boreas :is(.olympus39, .olympus49, .olympus51, .olympus55) p,
+.olympus30.boreas .olympus50,
+.olympus30.boreas .olympus50 li,
+.olympus70.boreas .olympus77,
+.olympus70.boreas .olympus77 p {
+  font-family: var(--boreas-lectura) !important;
+  font-size: var(--boreas-cuerpo) !important;
+  line-height: 1.8 !important;
+}
+
+.olympus30.boreas .olympus38 b,
+.olympus30.boreas .olympus53 dd,
+.olympus30.boreas .olympus52 .olympus54,
+.olympus30.boreas .olympus45 p,
+.olympus70.boreas .olympus82 > p,
+.olympus70.boreas .olympus83 dd,
+.olympus70.boreas :is(.olympus86, .olympus87),
+.olympus70.boreas :is(.olympus86, .olympus87) > p {
+  font-family: var(--boreas-lectura) !important;
+  font-size: var(--boreas-datos) !important;
+  line-height: 1.65 !important;
+}
+
+
+.olympus30.boreas :is(.olympus31, .olympus35, .olympus36, .olympus37, .olympus41, .olympus47, .olympus56, .olympus60),
+.olympus70.boreas :is(.olympus71, .olympus74, .olympus76, .olympus84),
+.olympus70.boreas .olympus82 > h3 {
+  font-family: var(--boreas-lectura) !important;
+}
+
 .olympus70.boreas {
   --or-fondo: #171B22;
   --or-panel: linear-gradient(rgba(132,150,168,.08),rgba(132,150,168,.08)), #171B22;
