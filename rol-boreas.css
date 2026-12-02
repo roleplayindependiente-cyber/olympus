@@ -739,3 +739,73 @@
     grid-template-columns: 1fr !important;
   }
 }
+
+@property --boreas-reflejo {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+
+.olympus30.boreas .olympus33 > img:first-of-type,
+.olympus70.boreas .olympus72 > img:first-of-type {
+  filter: drop-shadow(0 0 2px rgb(218 230 235 / 42%))
+          drop-shadow(0 0 8px rgb(132 150 168 / 48%));
+}
+
+
+.olympus30.boreas .olympus32::after,
+.olympus70.boreas .olympus75::after {
+  content: "";
+  position: absolute;
+  top: -9%;
+  left: 80%;
+  width: .23em;
+  height: .23em;
+  pointer-events: none;
+  background: #f1ede3;
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%,
+                     50% 100%, 39% 61%, 0 50%, 39% 39%);
+}
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+  .olympus30.boreas .olympus32,
+  .olympus70.boreas .olympus75 {
+    background: linear-gradient(110deg, transparent 42%, #fff 49%,
+                  #f1ede3 50%, transparent 58%)
+                  var(--boreas-reflejo, 100%) center / 260% 100% no-repeat,
+                linear-gradient(175deg, #f1ede3 10%, #dae6eb 50%, #aabac7 92%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+  }
+
+  .olympus30.boreas .olympus32,
+  .olympus30.boreas .olympus32 *,
+  .olympus70.boreas .olympus75,
+  .olympus70.boreas .olympus75 * {
+    -webkit-text-fill-color: transparent !important;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .olympus30.boreas .olympus32,
+    .olympus70.boreas .olympus75 {
+      animation: boreas-reflejo-titulo 2.8s ease-in-out .45s 1 both;
+    }
+  }
+}
+
+@keyframes boreas-reflejo-titulo {
+  from { --boreas-reflejo: 100%; }
+  to   { --boreas-reflejo: 0%; }
+}
+
+@media (forced-colors: active) {
+  .olympus30.boreas .olympus32,
+  .olympus30.boreas .olympus32 *,
+  .olympus70.boreas .olympus75,
+  .olympus70.boreas .olympus75 * {
+    background: none !important;
+    color: CanvasText !important;
+    -webkit-text-fill-color: CanvasText !important;
+  }
+}
