@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap");
 
-@font-face { font-family: "Boreas caligrafía"; font-display: swap; src: url("https://cdn.jsdelivr.net/npm/@fontsource/pinyon-script@5/files/pinyon-script-latin-400-normal.woff2") format("woff2"), url("fuentes/Z003-MediumItalic.otf") format("opentype"), local("Z003-MediumItalic"), local("Apple Chancery"), local("Monotype Corsiva"), local("Times New Roman Italic"), local("Liberation Serif Italic"); }
+@font-face { font-family: "Boreas caligrafía"; font-display: swap; src: url("https://cdn.jsdelivr.net/npm/@fontsource/pinyon-script@5/files/pinyon-script-latin-400-normal.woff2") format("woff2"), local("Z003-MediumItalic"), local("Apple Chancery"), local("Monotype Corsiva"), local("Times New Roman Italic"), local("Liberation Serif Italic"); }
 
 .bn-marco {
   --fondo: #181818;
@@ -76,6 +76,7 @@
 .bn-marco :is(.bn-pasos,.bn-reglas) li + li { margin-top: .45em; }
 .bn-marco :is(.bn-pasos,.bn-reglas) li::marker { color: var(--hielo); font: 700 .95em "Courier New", monospace; }
 
+ 
 .bn-marco .bn-franja { padding: 13px 16px; background: var(--banda); border-block: 1px solid var(--borde); color: var(--hielo); font: 700 11px/1.4 "Courier New", monospace; letter-spacing: .22em; text-transform: uppercase; text-align: center; }
 .bn-marco .bn-datos { padding: 26px 7.2% 33px; font-size: .92em; }
 .bn-marco .bn-premio { display: flex; align-items: center; gap: 22px; margin: 25px 0; padding: 12px 16px; border: 1px solid var(--borde); border-radius: 4px; }
@@ -102,8 +103,7 @@
   .bn-marco .bn-ficha { padding: 18px 15px; }
   .bn-marco .bn-seccion { padding-block: 26px 32px; }
 }
- 
-body.bn-vista { background: #1a1a1a; padding: 20px 8px; margin: 0; }
+
 
 @container (max-width: 360px) {
   .bn-marco .bn-bienvenida .bn-titulo { font-size: 36px; }
