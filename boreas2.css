@@ -102,7 +102,7 @@
   .bn-marco .bn-ficha { padding: 18px 15px; }
   .bn-marco .bn-seccion { padding-block: 26px 32px; }
 }
-
+ 
 body.bn-vista { background: #1a1a1a; padding: 20px 8px; margin: 0; }
 
 @container (max-width: 360px) {
