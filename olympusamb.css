@@ -1,16 +1,25 @@
 .olympus00 {
-  --oly-bg: #11100e;
-  --oly-panel: #191713;
+  --oly-bg: #191919;
+  --oly-panel: #1b1b1b;
+  --oly-detalle: #1c1c1c;
+  color-scheme: dark;
   --oly-gold: #c5ab76;
   --oly-ivory: #eee6d8;
   --oly-muted: #b6ad9d;
-  --oly-line: rgba(197,171,118,.26);
+  --oly-line: #252525;
   box-sizing: border-box;
   width: 100%; max-width: 900px; margin: 24px auto; padding: 30px;
   border: 1px solid var(--oly-line);
   background: var(--oly-bg); color: var(--oly-ivory);
   font: 13px/1.75 Arial, sans-serif; text-align: left;
   isolation: isolate; container-type: inline-size;
+}
+
+.dark .olympus00, .olympus00.dark {
+  --oly-bg: var(--dbckg1, #191919);
+  --oly-panel: var(--dbckg3, #1b1b1b);
+  --oly-detalle: var(--dbckg4, #1c1c1c);
+  --oly-line: var(--border2-c, #252525);
 }
 .olympus00 *, .olympus00 *::before, .olympus00 *::after { box-sizing: border-box; }
 .olympus00 :is(h2,h3,h4,p,dl,dt,dd) { margin: 0; padding: 0; }
@@ -59,7 +68,7 @@
 }
 .olympus13 {
   position: absolute; inset: auto 0 0; padding: 45px 17px 19px;
-  background: linear-gradient(transparent,rgba(10,9,7,.96));
+  background: linear-gradient(transparent, color-mix(in srgb, var(--oly-bg) 96%, transparent));
   transition: opacity .25s;
 }
 .olympus13 > span { color: #dfc99f; font-size: 9px; letter-spacing: 1.3px; text-transform: uppercase; }
@@ -67,7 +76,7 @@
 .olympus14 {
   position: absolute; inset: 0; padding: 20px; overflow-y: auto;
   opacity: 0; transform: translateY(8px); pointer-events: none;
-  background: rgba(17,16,14,.95); color: var(--oly-ivory);
+  background: color-mix(in srgb, var(--oly-detalle) 95%, transparent); color: var(--oly-ivory);
   font-size: 12px; line-height: 1.7; text-align: left;
   scrollbar-width: thin; scrollbar-color: var(--oly-gold) var(--oly-bg);
   transition: opacity .25s, transform .25s;
