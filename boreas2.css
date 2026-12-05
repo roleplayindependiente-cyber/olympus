@@ -1,6 +1,6 @@
+
+
 @import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap"); @import url("https://googleapis.com");
-
-
 @font-face { font-family: "Boreas Cursiva"; src: local("Times New Roman Italic"), local("Liberation Serif Italic"); }
 
 .olympus30.boreas {
@@ -31,7 +31,7 @@
 }
 .olympus30.boreas .bo-pagina, .olympus30.boreas .bo-pagina *, .olympus30.boreas .bo-pagina *::before, .olympus30.boreas .bo-pagina *::after { box-sizing: border-box; }
 .olympus30.boreas .bo-pagina {
-  font: 12px/1.25 var(--letra-texto);
+  font: 10px/1.25 var(--letra-texto);
   font-size: 1.46628cqw;
   letter-spacing: normal; text-transform: none;
   background: var(--fondo);
@@ -204,3 +204,4 @@
 }
 
 .olympus70.boreas .olympus-logo-rol { display: block; width: 80px; height: 80px; margin: 0 auto 20px; object-fit: contain; border: 0; background: none; }
+
