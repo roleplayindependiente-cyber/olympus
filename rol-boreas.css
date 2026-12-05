@@ -1,850 +1,161 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap");
-
-.olympus30.boreas,
-.olympus70.boreas {
-  --boreas-lectura: "Poppins", Arial, sans-serif;
-  --boreas-cuerpo: 15px;
-  --boreas-datos: 14px;
-}
-
-.olympus30.boreas :is(.olympus39, .olympus49, .olympus51, .olympus55) p,
-.olympus30.boreas .olympus50,
-.olympus30.boreas .olympus50 li,
-.olympus70.boreas .olympus77,
-.olympus70.boreas .olympus77 p {
-  font-family: var(--boreas-lectura) !important;
-  font-size: var(--boreas-cuerpo) !important;
-  line-height: 1.8 !important;
-}
-
-.olympus30.boreas .olympus38 b,
-.olympus30.boreas .olympus53 dd,
-.olympus30.boreas .olympus52 .olympus54,
-.olympus30.boreas .olympus45 p,
-.olympus70.boreas .olympus82 > p,
-.olympus70.boreas .olympus83 dd,
-.olympus70.boreas :is(.olympus86, .olympus87),
-.olympus70.boreas :is(.olympus86, .olympus87) > p {
-  font-family: var(--boreas-lectura) !important;
-  font-size: var(--boreas-datos) !important;
-  line-height: 1.65 !important;
-}
-
-
-.olympus30.boreas :is(.olympus31, .olympus35, .olympus36, .olympus37, .olympus41, .olympus47, .olympus56, .olympus60),
-.olympus70.boreas :is(.olympus71, .olympus74, .olympus76, .olympus84),
-.olympus70.boreas .olympus82 > h3 {
-  font-family: var(--boreas-lectura) !important;
-}
-
-.olympus70.boreas {
-  --or-fondo: #171B22;
-  --or-panel: linear-gradient(rgba(132,150,168,.08),rgba(132,150,168,.08)), #171B22;
-  --or-hielo: #DAE6EB;
-  --or-marfil: #F1EDE3;
-  --or-suave: #C5CBD1;
-  --or-linea: rgba(197, 203, 209, .3);
-
+/* El color pertenece al autor del post. Los fondos cambian con el tema del foro. */
+.BoreasRol00 {
+  --br-acento: var(--group, var(--accent2, #abc3ca));
+  --br-borde: var(--border1-c, #252525);
+  --br-lectura: var(--text, #aaa);
+  --br-fuente: "Poppins", Arial, sans-serif;
   box-sizing: border-box;
-  display: block;
-  position: relative;
-  isolation: isolate;
-  container-type: inline-size;
-
   width: 100%;
-  max-width: 475px;
-  min-width: 0;
-  margin: 25px auto;
-  padding: 0;
-
-  background: var(--or-fondo);
-  color: var(--or-marfil);
-
-  border: 1px solid #8496A8;
-  box-shadow:
-    0 0 0 4px rgba(132, 150, 168, .08),
-    0 12px 30px rgba(23, 27, 34, .12);
-
-  font-family: Arial, sans-serif;
-  font-size: 13px;
-  line-height: 1.85;
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 9px;
+  border: 1px solid var(--br-borde);
+  border-radius: 12px;
+  background: var(--dbckg1, #191919);
+  color: var(--br-lectura);
+  font: 400 14px/1.65 var(--br-fuente);
+  letter-spacing: normal;
   text-align: left;
   text-transform: none;
-  letter-spacing: normal;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
 }
-
-.olympus70.boreas *,
-.olympus70.boreas *::before,
-.olympus70.boreas *::after {
-  box-sizing: border-box;
+.BoreasRol00 *, .BoreasRol00 *::before, .BoreasRol00 *::after { box-sizing: border-box; }
+.BoreasRol00 .BoreasRol01 {
+  overflow: hidden;
+  border: 1px solid var(--br-borde);
+  border-radius: 7px;
+  background: var(--dbckg3, #1b1b1b);
 }
-
-.olympus70.boreas :is(h2, h3, p, dl, dt, dd) {
-  margin: 0;
-  padding: 0;
-}
-
-.olympus70.boreas .olympus71 {
+.BoreasRol00 .BoreasRol02 {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 14px;
+  padding: 14px 22px 13px;
+}
+.BoreasRol00 .BoreasRol03 {
+  display: block;
+  margin: 0;
+  color: var(--title, #eee);
+  font: italic 400 31px/1.05 Georgia, "Times New Roman", serif;
+  letter-spacing: -.025em;
+  text-transform: none;
+}
+.BoreasRol00 .BoreasRol04 {
+  display: block;
+  margin-top: 4px;
+  color: var(--br-acento);
+  font: 600 10px/1.5 var(--br-fuente);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.BoreasRol00 .BoreasRol05 {
+  display: grid;
+  place-items: center;
+  flex: 0 0 38px;
+  color: var(--br-acento);
+  font-size: 27px;
+  line-height: 1;
+}
+.BoreasRol00 .BoreasRol06 {
+  padding: 17px 22px 20px;
+  border-block: 1px solid var(--br-borde);
+  background: var(--dbckg4, #1c1c1c);
+  color: var(--br-lectura);
+  color: color-mix(in srgb, var(--br-lectura) 90%, var(--br-acento));
+  font: 400 14px/1.7 var(--br-fuente);
+  text-align: justify;
+  hyphens: auto;
+}
+.BoreasRol00 .BoreasRol06 p { margin: 0; color: inherit; font: inherit; text-align: inherit; }
+.BoreasRol00 .BoreasRol06 p + p { margin-top: 1em; }
+.BoreasRol00 .BoreasRol06 :is(b, strong, em, i, a, u) { color: var(--br-acento); }
+.BoreasRol00 .BoreasRol06 :is(b, strong) { font-weight: 700; }
+/* Pie compacto. Las notas de juego se abren al pulsar el resumen. */
+.BoreasRol00 .BoreasRol07 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 10px;
+  padding: 9px 13px;
+}
+.BoreasRol00 .BoreasRol09 {
+  min-width: 0;
+  display: flex;
   flex-wrap: wrap;
-  gap: 6px 14px;
-
-  padding: 13px 23px;
-  border-bottom: 1px solid var(--or-linea);
-
-  color: var(--or-suave);
-  font: 8px/1.6 Arial, sans-serif;
-  letter-spacing: 1.5px;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+.BoreasRol00 .BoreasRol10 {
+  min-width: 0;
+  color: var(--br-lectura);
+  font: 400 11px/1.45 var(--br-fuente);
+}
+.BoreasRol00 .BoreasRol09 > .BoreasRol10:first-child { flex-basis: 100%; }
+.BoreasRol00 .BoreasRol10 > span:first-child {
+  margin-right: 4px;
+  color: var(--br-acento);
+  font: 600 9px/1.45 var(--br-fuente);
+  letter-spacing: .045em;
   text-transform: uppercase;
 }
-
-.olympus70.boreas .olympus71 > span:first-child {
-  color: var(--or-hielo);
-  letter-spacing: 2.3px;
+.BoreasRol00 .BoreasRol10 a { color: var(--br-acento); text-underline-offset: .15em; }
+.BoreasRol00 .BoreasRol13 { flex-basis: 100%; min-width: 0; }
+.BoreasRol00 .BoreasRol13 summary {
+  width: fit-content;
+  cursor: pointer;
+  color: var(--br-acento);
+  font: 500 11px/1.55 var(--br-fuente);
 }
-
-.olympus70.boreas .olympus72 {
-  padding: 28px 30px 30px;
-  text-align: center;
+.BoreasRol00 .BoreasRol13 summary:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
+.BoreasRol00 .BoreasRol13[open] summary { margin-bottom: 4px; }
+.BoreasRol00 .BoreasRol13 .BoreasRol10 + .BoreasRol10 { margin-top: 3px; }
+.BoreasRol00 .BoreasRol08, .BoreasRol00 .BoreasRol11 {
+  color: var(--br-lectura);
+  font: italic 400 10px/1.4 var(--br-fuente);
 }
-
-.olympus70.boreas .olympus73 {
-  display: block;
-  width: 67px;
-  height: 76px;
-  margin: 0 auto 19px;
-
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: contain;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 136' fill='none' stroke='%23DAE6EB' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='60' cy='59' r='47'/%3E%3Cpath d='M39 38h42M37 34h46M43 51h34M46 52v44h28V52M53 54v39M60 54v39M67 54v39M42 99h36M38 104h44M41 49c-10 0-10-13-2-13 7 0 7 10 1 10-4 0-4-5-1-5M79 49c10 0 10-13 2-13-7 0-7 10-1 10 4 0 4-5 1-5M55 120C35 113 24 100 21 81M65 120c20-7 31-20 34-39'/%3E%3Cpath d='M24 94c-10-2-13-10-12-16 8 2 12 8 12 16ZM30 105c-11 0-17-6-18-12 9-1 15 4 18 12ZM41 114c-10 3-18-1-21-7 9-3 16 0 21 7ZM96 94c10-2 13-10 12-16-8 2-12 8-12 16ZM90 105c11 0 17-6 18-12-9-1-15 4-18 12ZM79 114c10 3 18-1 21-7-9-3-16 0-21 7Z' fill='%23DAE6EB' stroke='none'/%3E%3C/svg%3E");
-}
-
-.olympus70.boreas .olympus74 {
-  display: block;
-  color: var(--or-suave);
-
-  font: 8px/1.6 Arial, sans-serif;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.olympus70.boreas .olympus75 {
-  display: inline-block;
+.BoreasRol00 .BoreasRol11 small { font: 500 8px/1.5 var(--br-fuente); letter-spacing: .08em; }
+.BoreasRol00 .BoreasRol12 {
   position: relative;
-  z-index: 0;
-
-  max-width: 100%;
-  margin: 21px 0 18px;
-  padding: 9px 7px;
-
-  color: var(--or-hielo);
-  background: transparent;
-
-  font: normal 32px/1.2 Georgia, serif;
-  font-size: clamp(25px, 7.4cqi, 35px);
-  letter-spacing: .035em;
-  text-align: center;
-  text-transform: uppercase;
-  text-shadow: none;
-  overflow-wrap: anywhere;
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  justify-self: end;
+  padding: 3px;
+  background: var(--dbckg4, #1c1c1c);
+  border: 1px solid var(--br-borde);
+  border-color: color-mix(in srgb, var(--br-acento) 32%, var(--br-borde));
+  border-radius: 10px;
 }
-
-.olympus70.boreas .olympus75::before {
+.BoreasRol00 .BoreasRol12::after {
   content: "";
   position: absolute;
-  z-index: -1;
-  inset: -8px 0;
-
-  border: 1px solid var(--or-hielo);
-  border-radius: 50%;
-  opacity: .35;
-
-  transform: rotate(-8deg);
+  inset: 3px;
+  border-radius: 6px;
+  background: linear-gradient(140deg, rgba(192, 218, 230, .19), rgba(75, 110, 141, .12));
   pointer-events: none;
 }
-
-.olympus70.boreas .olympus76 {
-  max-width: 330px;
-  margin: 0 auto;
-
-  color: var(--or-suave);
-  font: normal 14px/1.6 Georgia, serif;
-  text-align: center;
-}
-
-.olympus70.boreas .olympus77 {
-  padding: 27px 33px 12px;
-  border-top: 1px solid var(--or-linea);
-
-  color: var(--or-marfil);
-  font: 14px/1.95 Arial, sans-serif;
-
-  text-align: left;
-  text-transform: none;
-  letter-spacing: normal;
-  overflow-wrap: anywhere;
-}
-
-.olympus70.boreas .olympus77 > p {
-  margin: 0 0 19px;
-  padding: 0;
-
-  color: var(--or-marfil);
-  font: inherit;
-  text-align: inherit;
-}
-
-.olympus70.boreas .olympus78 {
-  display: flex;
-  align-items: center;
-  gap: 17px;
-  margin: 4px 33px 24px;
-
-  color: var(--or-hielo);
-}
-
-.olympus70.boreas .olympus78::before,
-.olympus70.boreas .olympus78::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--or-linea);
-}
-
-.olympus70.boreas .olympus78 > span {
-  font: 22px/1 Georgia, serif;
-}
-
-.olympus70.boreas .olympus79 {
-  padding: 0 27px 27px;
-}
-
-.olympus70.boreas .olympus80 {
-  display: grid;
-  grid-template-columns: 76px minmax(0, 1fr);
-  align-items: center;
-  gap: 19px;
-
-  padding: 19px;
-  background: var(--or-panel);
-  border: 1px solid var(--or-linea);
-}
-
-.olympus70.boreas .olympus81 {
-  position: relative;
-  width: 76px;
-  height: 88px;
-  padding: 1px;
-
-  background: var(--or-hielo);
-
-  clip-path: polygon(
-    50% 0,
-    100% 25%,
-    100% 75%,
-    50% 100%,
-    0 75%,
-    0 25%
-  );
-}
-
-.olympus70.boreas .olympus81 > img {
+.BoreasRol00 .BoreasRol12 img {
   display: block;
-  width: 100%;
-  height: 100%;
+  width: 70px;
+  height: 70px;
   max-width: none;
   margin: 0;
+  padding: 0;
   border: 0;
+  border-radius: 6px;
   object-fit: cover;
-  object-position: 50% 35%;
-  clip-path: polygon(
-    50% 0,
-    100% 25%,
-    100% 75%,
-    50% 100%,
-    0 75%,
-    0 25%
-  );
-
-  filter:
-    grayscale(.15)
-    saturate(.65)
-    brightness(.82)
-    contrast(.88);
+  filter: saturate(.6) contrast(.94);
+  opacity: .84;
 }
-
-.olympus70.boreas .olympus81::after {
-  content: "";
-  position: absolute;
-  inset: 1px;
-  pointer-events: none;
-
-  background: rgba(132, 150, 168, .17);
-
-  clip-path: polygon(
-    50% 0,
-    100% 25%,
-    100% 75%,
-    50% 100%,
-    0 75%,
-    0 25%
-  );
-}
-
-.olympus70.boreas .olympus82 {
-  min-width: 0;
-}
-
-.olympus70.boreas .olympus82 > span {
-  display: block;
-  margin-bottom: 7px;
-
-  color: var(--or-suave);
-  font: 8px/1.5 Arial, sans-serif;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-}
-
-.olympus70.boreas .olympus82 > h3 {
-  color: var(--or-hielo);
-  font: normal 20px/1.25 Georgia, serif;
-
-  letter-spacing: normal;
-  text-transform: none;
-  overflow-wrap: anywhere;
-}
-
-.olympus70.boreas .olympus82 > p {
-  margin-top: 9px;
-
-  color: var(--or-suave);
-  font: 10px/1.6 Arial, sans-serif;
-  overflow-wrap: anywhere;
-}
-
-.olympus70.boreas .olympus83 {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px 21px;
-  margin-top: 21px;
-}
-
-.olympus70.boreas .olympus83 > div {
-  min-width: 0;
-}
-
-.olympus70.boreas .olympus83 > div:nth-child(n + 3) {
-  grid-column: 1 / -1;
-}
-
-.olympus70.boreas .olympus83 dt {
-  margin-bottom: 5px;
-
-  color: var(--or-hielo);
-  font: 8px/1.5 Arial, sans-serif;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-}
-
-.olympus70.boreas .olympus83 dd {
-  color: var(--or-suave);
-  font: 11px/1.75 Arial, sans-serif;
-  overflow-wrap: anywhere;
-}
-
-.olympus70.boreas .olympus84 {
-  padding: 15px 23px;
-  border-top: 1px solid var(--or-linea);
-
-  color: var(--or-suave);
-  font: normal 12px/1.6 Georgia, serif;
-  text-align: center;
-}
-
-@container (max-width: 360px) {
-  .olympus70.boreas .olympus71 {
-    justify-content: center;
-    text-align: center;
-  }
-
-  .olympus70.boreas .olympus72 {
-    padding: 25px 20px;
-  }
-
-  .olympus70.boreas .olympus77 {
-    padding: 23px 22px 10px;
-  }
-
-  .olympus70.boreas .olympus78 {
-    margin-right: 22px;
-    margin-left: 22px;
-  }
-
-  .olympus70.boreas .olympus79 {
-    padding: 0 18px 23px;
-  }
-
-  .olympus70.boreas .olympus80 {
-    grid-template-columns: 62px minmax(0, 1fr);
-    gap: 13px;
-    padding: 14px;
-  }
-
-  .olympus70.boreas .olympus81 {
-    width: 62px;
-    height: 72px;
-  }
-
-  .olympus70.boreas .olympus82 > h3 {
-    font-size: 18px;
-  }
-}
-
-@container (max-width: 280px) {
-  .olympus70.boreas .olympus80 {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    text-align: center;
-  }
-
-  .olympus70.boreas .olympus83 {
-    grid-template-columns: 1fr;
-  }
-}
-
-.olympus70.boreas {
-  box-sizing: border-box !important;
-  display: block !important;
-  float: none !important;
-  clear: both;
-  min-width: 0 !important;
-  width: 100% !important;
-  text-align: left;
-}
-
-.olympus70.boreas {
-  max-width: 475px !important;
-}
-
-.olympus70.boreas * {
-  box-sizing: border-box !important;
-}
-
-.olympus70.boreas > br,
-.olympus70.boreas :is(
-  .olympus71, .olympus72, .olympus78,
-  .olympus79, .olympus80, .olympus81,
-  .olympus82, .olympus83, .olympus84
-) > br,
-.olympus70.boreas .olympus83 > div > br {
-  display: none !important;
-}
-
-.olympus70.boreas .olympus83,
-.olympus70.boreas .olympus83 :is(div, dt, dd) {
-  position: static !important;
-  float: none !important;
-  clear: none !important;
-
-  width: auto !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
-  height: auto !important;
-  min-height: 0 !important;
-
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-
-  background: transparent !important;
-  box-shadow: none !important;
-
-  text-align: left !important;
-  text-transform: none;
-  letter-spacing: normal;
-}
-
-.olympus70.boreas .olympus83 :is(dt, dd) {
-  display: block !important;
-}
-
-.olympus70.boreas .olympus83::before,
-.olympus70.boreas .olympus83::after,
-.olympus70.boreas .olympus83 :is(div, dt, dd)::before,
-.olympus70.boreas .olympus83 :is(div, dt, dd)::after {
-  content: none !important;
-}
-
-.olympus70.boreas .olympus83 {
-  display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 15px 21px !important;
-  margin-top: 21px !important;
-}
-
-.olympus70.boreas .olympus83 > div {
-  display: block !important;
-}
-
-.olympus70.boreas .olympus83 > div:nth-of-type(n + 3) {
-  grid-column: 1 / -1 !important;
-}
-
-.olympus70.boreas .olympus83 dt {
-  margin-bottom: 5px !important;
-  color: var(--or-hielo) !important;
-  font: 8px/1.5 Arial, sans-serif !important;
-  letter-spacing: 1.5px !important;
-  text-transform: uppercase !important;
-}
-
-.olympus70.boreas .olympus83 dd {
-  color: var(--or-suave);
-  font: 11px/1.75 Arial, sans-serif !important;
-  overflow-wrap: anywhere;
-}
-
-.olympus70.boreas .olympus81 > img {
-  display: block !important;
-  float: none !important;
-  width: 100% !important;
-  height: 100% !important;
-  max-width: none !important;
-  max-height: none !important;
-  margin: 0 !important;
-  border: 0 !important;
-  object-fit: cover !important;
-}
-
-@container (max-width: 330px) {
-  .olympus70.boreas .olympus83 {
-    grid-template-columns: 1fr !important;
-  }
-}
-
-.olympus70.boreas {
-  width: 100% !important;
-  max-width: 475px !important;
-  min-width: 0 !important;
-  box-sizing: border-box !important;
-}
-
-.olympus70.boreas .olympus78 {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 17px !important;
-
-  margin: 7px 28px 23px !important;
-  padding: 0 !important;
-}
-
-.olympus70.boreas .olympus78::before,
-.olympus70.boreas .olympus78::after {
-  content: "" !important;
-  display: block !important;
-  flex: 1 1 0 !important;
-
-  height: 1px !important;
-  background: var(--or-linea) !important;
-}
-
-.olympus70.boreas .olympus78 > .olympus85 {
-  display: block !important;
-  flex: 0 0 32px !important;
-
-  width: 32px !important;
-  height: 38px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-
-  font-size: 0 !important;
-  line-height: 0 !important;
-  border: 0 !important;
-
-  background: center / contain no-repeat !important;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46' fill='none' stroke='%23DAE6EB' stroke-width='1.15' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='20' cy='21' rx='17' ry='18'/%3E%3Cpath d='M11 12h18M12 15h16M14 20h12v13H14ZM18 22v9m4-9v9M12 36h16M10 39h20M13 19c-6 0-6-7-2-7 4 0 4 5 1 5M27 19c6 0 6-7 2-7-4 0-4 5-1 5'/%3E%3C/svg%3E") !important;
-}
-
-.olympus70.boreas .olympus85::before,
-.olympus70.boreas .olympus85::after {
-  content: none !important;
-}
-
-.olympus70.boreas .olympus79 {
-  display: block !important;
-  padding: 0 27px 27px !important;
-  margin: 0 !important;
-}
-
-.olympus70.boreas .olympus80 {
-  display: grid !important;
-  grid-template-columns: 76px minmax(0, 1fr) !important;
-  align-items: center !important;
-  gap: 21px !important;
-
-  width: 100% !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  padding: 19px !important;
-
-  background: var(--or-panel) !important;
-  border: 1px solid var(--or-linea) !important;
-}
-
-.olympus70.boreas .olympus81 {
-  position: relative !important;
-
-  width: 76px !important;
-  height: 88px !important;
-  margin: 0 !important;
-  padding: 1px !important;
-
-  background: var(--or-hielo) !important;
-  overflow: hidden !important;
-
-  clip-path: polygon(
-    50% 0, 100% 25%, 100% 75%,
-    50% 100%, 0 75%, 0 25%
-  );
-}
-
-.olympus70.boreas .olympus81 > img {
-  display: block !important;
-  float: none !important;
-
-  width: 100% !important;
-  height: 100% !important;
-  max-width: none !important;
-  max-height: none !important;
-
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-
-  object-fit: cover !important;
-  object-position: 50% 35% !important;
-
-  filter:
-    grayscale(.15)
-    saturate(.65)
-    brightness(.82)
-    contrast(.88) !important;
-}
-
-.olympus70.boreas .olympus82 {
-  display: grid !important;
-  grid-template-columns: minmax(0, 1fr) !important;
-  gap: 13px !important;
-
-  min-width: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-
-.olympus70.boreas .olympus86 {
-  display: block !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-
-.olympus70.boreas .olympus86 > span {
-  display: block !important;
-  margin: 0 0 5px !important;
-  padding: 0 !important;
-
-  color: var(--or-hielo) !important;
-  font: 9px/1.5 Arial, sans-serif !important;
-  letter-spacing: 1.6px !important;
-  text-transform: uppercase !important;
-  text-align: left !important;
-}
-
-.olympus70.boreas .olympus86 > p {
-  display: block !important;
-  margin: 0 !important;
-  padding: 0 !important;
-
-  color: var(--or-marfil) !important;
-  font: 12px/1.65 Arial, sans-serif !important;
-  letter-spacing: normal !important;
-  text-transform: none !important;
-  text-align: left !important;
-  overflow-wrap: anywhere;
-}
-
-.olympus70.boreas .olympus83 {
-  display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 0 22px !important;
-
-  width: 100% !important;
-  min-width: 0 !important;
-  margin: 8px 0 0 !important;
-  padding: 0 !important;
-
-  border: 0 !important;
-  background: transparent !important;
-}
-
-.olympus70.boreas .olympus83 > .olympus87 {
-  display: block !important;
-  float: none !important;
-  grid-column: auto !important;
-
-  width: auto !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  padding: 17px 0 !important;
-
-  border: 0 !important;
-  border-bottom: 1px solid var(--or-linea) !important;
-  background: transparent !important;
-
-  text-align: left !important;
-}
-
-.olympus70.boreas .olympus83 > .olympus87:nth-of-type(n + 3) {
-  grid-column: 1 / -1 !important;
-}
-
-.olympus70.boreas .olympus83 > .olympus87:last-of-type {
-  padding-bottom: 0 !important;
-  border-bottom: 0 !important;
-}
-
-.olympus70.boreas .olympus87 > span {
-  display: block !important;
-  margin: 0 0 7px !important;
-  padding: 0 !important;
-
-  color: var(--or-hielo) !important;
-  font: 9px/1.5 Arial, sans-serif !important;
-  letter-spacing: 1.5px !important;
-  text-transform: uppercase !important;
-  text-align: left !important;
-}
-
-.olympus70.boreas .olympus87 > p {
-  display: block !important;
-  width: auto !important;
-  margin: 0 !important;
-  padding: 0 !important;
-
-  color: var(--or-suave) !important;
-  font: 12px/1.8 Arial, sans-serif !important;
-  letter-spacing: normal !important;
-  text-transform: none !important;
-  text-align: left !important;
-  overflow-wrap: anywhere;
-}
-
-.olympus70.boreas :is(
-  .olympus78, .olympus79, .olympus80,
-  .olympus81, .olympus82, .olympus83,
-  .olympus86, .olympus87
-) > br {
-  display: none !important;
-}
-
-@container (max-width: 360px) {
-  .olympus70.boreas .olympus79 {
-    padding: 0 18px 23px !important;
-  }
-
-  .olympus70.boreas .olympus78 {
-    margin-right: 22px !important;
-    margin-left: 22px !important;
-  }
-
-  .olympus70.boreas .olympus80 {
-    grid-template-columns: 62px minmax(0, 1fr) !important;
-    gap: 15px !important;
-    padding: 15px !important;
-  }
-
-  .olympus70.boreas .olympus81 {
-    width: 62px !important;
-    height: 72px !important;
-  }
-}
-
-@container (max-width: 280px) {
-  .olympus70.boreas .olympus83 {
-    grid-template-columns: 1fr !important;
-  }
-}
-
-@property --boreas-reflejo {
-  syntax: "<percentage>";
-  inherits: false;
-  initial-value: 100%;
-}
-
-
-.olympus30.boreas .olympus33 > img:first-of-type,
-.olympus70.boreas .olympus72 > img:first-of-type {
-  filter: drop-shadow(0 0 2px rgb(218 230 235 / 42%))
-          drop-shadow(0 0 8px rgb(132 150 168 / 48%));
-}
-
-
-.olympus30.boreas .olympus32::after,
-.olympus70.boreas .olympus75::after {
-  content: "";
-  position: absolute;
-  top: -9%;
-  left: 80%;
-  width: .23em;
-  height: .23em;
-  pointer-events: none;
-  background: #f1ede3;
-  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%,
-                     50% 100%, 39% 61%, 0 50%, 39% 39%);
-}
-
-@supports ((background-clip: text) or (-webkit-background-clip: text)) {
-  .olympus30.boreas .olympus32,
-  .olympus70.boreas .olympus75 {
-    background: linear-gradient(110deg, transparent 42%, #fff 49%,
-                  #f1ede3 50%, transparent 58%)
-                  var(--boreas-reflejo, 100%) center / 260% 100% no-repeat,
-                linear-gradient(175deg, #f1ede3 10%, #dae6eb 50%, #aabac7 92%) !important;
-    -webkit-background-clip: text !important;
-    background-clip: text !important;
-  }
-
-  .olympus30.boreas .olympus32,
-  .olympus30.boreas .olympus32 *,
-  .olympus70.boreas .olympus75,
-  .olympus70.boreas .olympus75 * {
-    -webkit-text-fill-color: transparent !important;
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .olympus30.boreas .olympus32,
-    .olympus70.boreas .olympus75 {
-      animation: boreas-reflejo-titulo 2.8s ease-in-out .45s 1 both;
-    }
-  }
-}
-
-@keyframes boreas-reflejo-titulo {
-  from { --boreas-reflejo: 100%; }
-  to   { --boreas-reflejo: 0%; }
-}
-
-@media (forced-colors: active) {
-  .olympus30.boreas .olympus32,
-  .olympus30.boreas .olympus32 *,
-  .olympus70.boreas .olympus75,
-  .olympus70.boreas .olympus75 * {
-    background: none !important;
-    color: CanvasText !important;
-    -webkit-text-fill-color: CanvasText !important;
-  }
+.BoreasRol00 .BoreasRol12:has(img[src="URL_DEL_RETRATO"]) { display: none; }
+.BoreasRol00 .BoreasRol07:not(:has(.BoreasRol12 img:not([src="URL_DEL_RETRATO"]))) { grid-template-columns: minmax(0, 1fr); }
+/* Publicaciones que aún llevan el HTML anterior. */
+.BoreasRol00 .BoreasRol07 > .BoreasRol08 { grid-column: 1 / -1; }
+.BoreasRol00 .BoreasRol07 > .BoreasRol11 { grid-column: 1; }
+.BoreasRol00 .BoreasRol07 > .BoreasRol08 ~ .BoreasRol12 { grid-row: 2 / 4; }
+@container (max-width: 340px) {
+  .BoreasRol00 .BoreasRol02, .BoreasRol00 .BoreasRol06 { padding-inline: 14px; }
+  .BoreasRol00 .BoreasRol07 { padding-inline: 10px; column-gap: 8px; }
 }
