@@ -1,5 +1,5 @@
-/* BOREAS · The Frozen Olympus. Las imágenes se cambian en el HTML. */
-@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap"); @import url("https://googleapis.com");
+
 
 @font-face { font-family: "Boreas Cursiva"; src: local("Times New Roman Italic"), local("Liberation Serif Italic"); }
 
@@ -22,7 +22,7 @@
   --fondo-playlist: #252b30;
   --fondo-codigo: #1c1c1c;
   --barra-codigo: #2b2a29;
-  --letra-texto: Arial, Helvetica, sans-serif;
+  --letra-texto: font-family: "Poppins", sans-serif;
   --letra-titulos: 'Pinyon Script', 'Edwardian Script ITC', 'Snell Roundhand', Z003, 'Boreas Cursiva', serif;
   --serif: "Times New Roman", Georgia, serif;
   display: block; width: 100%; max-width: 920px; margin: 0 auto;
@@ -31,7 +31,7 @@
 }
 .olympus30.boreas .bo-pagina, .olympus30.boreas .bo-pagina *, .olympus30.boreas .bo-pagina *::before, .olympus30.boreas .bo-pagina *::after { box-sizing: border-box; }
 .olympus30.boreas .bo-pagina {
-  font: 10px/1.25 var(--letra-texto);
+  font: 12px/1.25 var(--letra-texto);
   font-size: 1.46628cqw;
   letter-spacing: normal; text-transform: none;
   background: var(--fondo);
