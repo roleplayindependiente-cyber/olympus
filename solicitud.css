@@ -1,0 +1,128 @@
+}
+
+.olympus130 .olympus139 > small {
+  display: block;
+  margin-top: 4px;
+  color: #bdb5a7 !important;
+  font: 8px/1.6 "Poppins", Arial, sans-serif !important;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.olympus130 .olympus140 {
+  margin-top: 24px;
+  padding-top: 15px;
+  border-top: 1px solid var(--equipo-linea);
+  color: #cfb581 !important;
+  font: italic 11px/1.6 Georgia, serif !important;
+  text-align: center;
+}
+
+.olympus130 > br,
+.olympus130 .olympus131 > br,
+.olympus130 .olympus132 > br,
+.olympus130 .olympus136 > br,
+.olympus130 .olympus137 > br,
+.olympus130 .olympus139 > br {
+  display: none !important;
+}
+
+@media (max-width: 480px) {
+  .olympus130.olympus130 {
+    padding: 20px;
+  }
+}
+.olympus120 {
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  max-width: 380px;
+  margin: 20px auto;
+  padding: 16px 20px;
+  border: 1px solid var(--equipo-linea);
+  border-radius: 8px;
+  background: var(--equipo-fondo) !important;
+  text-align: left !important;
+}
+
+.olympus120 .olympus121 {
+  display: block;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.olympus120 .olympus122 {
+  display: block;
+  margin: 0 0 7px;
+  padding: 0;
+  color: #eee6d8 !important;
+  font: normal 22px/1.2 Georgia, serif !important;
+  letter-spacing: -.4px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  text-shadow: none !important;
+}
+
+.olympus120 .olympus123 {
+  display: block;
+  margin: 0;
+  padding: 0;
+  color: #cfb581 !important;
+  font: normal 10px/1.6 "Poppins", Arial, sans-serif !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  text-shadow: none !important;
+}
+
+.olympus120 .olympus124 {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--equipo-linea);
+  border-radius: 50%;
+  background: transparent !important;
+  color: #cfb581 !important;
+  font: normal 28px/1 Georgia, serif !important;
+  text-shadow: none !important;
+}
+
+.olympus120 .olympus124::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 9px;
+  width: 26px;
+  height: 9px;
+  border: 1px solid #cfb581;
+  border-radius: 50%;
+  background: var(--equipo-fondo);
+  transform: rotate(-12deg);
+}
+
+.olympus120 .olympus124::after {
+  content: "";
+  position: absolute;
+  right: -3px;
+  bottom: 0;
+  width: 9px;
+  height: 5px;
+  border-left: 2px solid #cfb581;
+  border-bottom: 2px solid #cfb581;
+  background: var(--equipo-fondo);
+  box-shadow: 0 0 0 4px var(--equipo-fondo);
+  transform: rotate(-45deg);
+}
+
+.olympus120 > br,
